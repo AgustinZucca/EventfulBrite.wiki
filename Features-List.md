@@ -14,7 +14,7 @@
 - Logged in users can see and refund their tickets.
 
 
-UPCOMING FEATURES
+# UPCOMING FEATURES
 # 4. Categories
 - Users can create categories whenever they are creating their event.
 - Users can also filter through different events through categories.
